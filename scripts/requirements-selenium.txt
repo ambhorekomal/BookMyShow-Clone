@@ -1,0 +1,4 @@
+# For concurrent_booking_selenium.py (50 users, 1 seat - Selenium + API)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+requests>=2.31.0
